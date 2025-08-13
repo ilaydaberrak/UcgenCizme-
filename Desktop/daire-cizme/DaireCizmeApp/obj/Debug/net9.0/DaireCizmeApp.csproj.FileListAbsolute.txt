@@ -1,0 +1,15 @@
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.sourcelink.json
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\bin\Debug\net9.0\DaireCizmeApp.exe
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\bin\Debug\net9.0\DaireCizmeApp.deps.json
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\bin\Debug\net9.0\DaireCizmeApp.runtimeconfig.json
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\bin\Debug\net9.0\DaireCizmeApp.dll
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\bin\Debug\net9.0\DaireCizmeApp.pdb
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.dll
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\refint\DaireCizmeApp.dll
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.pdb
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\DaireCizmeApp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\daire-cizme\DaireCizmeApp\obj\Debug\net9.0\ref\DaireCizmeApp.dll
